@@ -706,6 +706,10 @@ section.bl-expand .bl-icon-close {
   background: transparent;
 }
 
+.mobile-profile-picture {
+  display: none;
+}
+
 .bl-main>section.topleft.woman {
   background-image: url('../images/woman.jpg');
 }
@@ -1972,24 +1976,72 @@ body.blog .pagination li a i {
 
   .bl-main>section.topleft {
     height: auto;
-    top: 20%;
+    top: 1%;
+    z-index: 2;
+  }
+
+  .bl-main>section.topleft .bl-box {
+    height: auto;
+    display: block;
+    text-align: center;
+    padding-top: 0;
+  }
+
+  .bl-main>section.topleft .bl-box > .row {
+    margin: 0;
+  }
+
+  .mobile-profile-picture {
+    display: block;
+    width: 200px;
+    height: 285px;
+    margin: 0 auto 12px;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+
+  .mobile-profile-picture img {
+    display: block;
+    width: 100% !important;
+    max-width: none;
+    height: 100% !important;
+    object-fit: cover;
+    object-position: center 20%;
+  }
+
+  .bl-main>section.topleft .bl-box h3 {
+    margin: 0;
+    line-height: 1.15;
+  }
+
+  .bl-main>section.topleft .bl-box .ah-headline span:first-child {
+    font-size: 16px;
+  }
+
+  .bl-main>section.topleft .bl-box .ah-headline.clip .my-name {
+    font-size: 25px;
+    margin: 7px 0;
+  }
+
+  .bl-main>section.topleft .bl-box .ah-headline.clip .ah-words-wrapper {
+    font-size: 16px;
   }
 
   .bl-main>section:nth-child(2):not(.bl-expand) {
     left: 0;
-    top: calc(49% - 72px);
-    height: 17%;
+    top: 60.5%;
+    height: 10%;
   }
 
   .bl-main>section:nth-child(3):not(.bl-expand) {
-    top: calc(66% - 48px);
-    height: 17%;
+    top: 75%;
+    height: 10%;
   }
 
   .bl-main>section:nth-child(4):not(.bl-expand) {
     background: #fff;
-    top: calc(83% - 24px);
-    height: 17%;
+    top: 89.5%;
+    height: 10%;
     left: 0;
   }
 	.infos {
@@ -2247,7 +2299,15 @@ body.blog .pagination li a i {
   }
 
   .bl-main>section:nth-child(2):not(.bl-expand) {
-    top: calc(49% - 45px);
+    top: 60.5%;
+  }
+
+  .bl-main>section:nth-child(3):not(.bl-expand) {
+    top: 75%;
+  }
+
+  .bl-main>section:nth-child(4):not(.bl-expand) {
+    top: 89.5%;
   }
 
   .bl-main>section:nth-child(2).bl-expand, .bl-main>section:nth-child(3).bl-expand, .bl-main>section:nth-child(4).bl-expand {
@@ -2540,6 +2600,17 @@ h1.name,
         font-size: 28px !important;
         line-height: 1.3 !important;
         margin: 12px 0 !important;
+    }
+
+    .bl-main > section.topleft .bl-box .ah-headline.clip .ah-words-wrapper {
+        width: 100%;
+        text-align: center;
+        font-size: 16px !important;
+        line-height: 1.2 !important;
+    }
+
+    .bl-main > section.topleft .bl-box .ah-words-wrapper b.is-visible {
+        left: auto;
     }
 }
 
